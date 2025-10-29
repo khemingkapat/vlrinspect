@@ -27,10 +27,12 @@ from .logic.map import (
     get_players_map_agent_pool,
 )
 from .map import (
+    plot_players_agents_maps_pool,
     plot_team_pick_ban,
     plot_team_side_bias,
     plot_map_pistol_impact,
     plot_players_map_agent_pool,
+    plot_maps_agent_pool,
 )
 
 
@@ -71,3 +73,5 @@ class Visualizer:
 
     get_map_pistol_impact = staticmethod(get_map_pistol_impact)
     plot_map_pistol_impact = staticmethod(plot_map_pistol_impact)
+    plot_maps_agent_pool = staticmethod(plot_maps_agent_pool)
+    plot_players_agents_maps_pool = staticmethod(plot_players_agents_maps_pool)
