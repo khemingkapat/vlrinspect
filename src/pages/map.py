@@ -13,8 +13,8 @@ def map_page():
     # Create individual figures
     team_1_pick_ban = Visualizer.plot_team_pick_ban(team_1_history)
     team_2_pick_ban = Visualizer.plot_team_pick_ban(team_2_history)
-    team_1_map_agent = Visualizer.plot_players_map_agent_pool(team_1_history)
-    team_2_map_agent = Visualizer.plot_players_map_agent_pool(team_2_history)
+    team_1_map_agent = Visualizer.plot_maps_agent_pool(team_1_history)
+    team_2_map_agent = Visualizer.plot_maps_agent_pool(team_2_history)
     team_1_side_bias = Visualizer.plot_team_side_bias(team_1_history)
     team_2_side_bias = Visualizer.plot_team_side_bias(team_2_history)
     team_1_pistol_impact = Visualizer.plot_map_pistol_impact(team_1_history)
