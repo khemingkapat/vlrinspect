@@ -2,6 +2,8 @@
 
 This is a web scraping tool built in Python using Streamlit to pull and analyze detailed match statistics from VLR.gg. The application is designed to help analysts, coaches, and Valorant fans access comprehensive match data for research and study.
 
+> now project is lived on https://vlrinspect.streamlit.app/ you can go check it out
+
 ### Features
 
 The scraper provides three main levels of data analysis to give you a complete picture of a team's performance.
