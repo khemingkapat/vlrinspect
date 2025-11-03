@@ -146,7 +146,7 @@ def get_player_stat_history(
     overview = matches.overview.xs(matches.short_name, level="team")
 
     abbr = {
-        "Rating 2.0": "r2.0",
+        "Rating 2.0": "r",
         "ACS": "acs",
         "Kill": "k",
         "Death": "d",

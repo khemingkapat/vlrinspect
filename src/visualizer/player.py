@@ -61,7 +61,6 @@ def plot_player_stats(
         values=stat_column,
         aggfunc="first",
     ).reset_index()
-    print(df_pivot)
 
     names = df_pivot["name"].astype(str).to_list()
 
@@ -170,7 +169,18 @@ def plot_players_agent_pool(matches: MatchHistory):
         if col not in ["index", "name", "agent", "game_id"]
     ]
     x_stat, y_stat = all_cols
-    colors = ["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b"]
+    colors = [
+        "#1f77b4",  # Blue
+        "#ff7f0e",  # Orange
+        "#2ca02c",  # Green
+        "#d62728",  # Red
+        "#9467bd",  # Purple
+        "#8c564b",  # Brown
+        "#e377c2",  # Pink (Added)
+        "#7f7f7f",  # Gray (Added)
+        "#bcbd22",  # Yellow-Green / Olive (Added)
+        "#17becf",  # Cyan (Added)
+    ]
     color_map = {
         player: colors[i] for i, player in enumerate(player_agent_pool.name.unique())
     }
